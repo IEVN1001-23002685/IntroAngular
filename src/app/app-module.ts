@@ -10,6 +10,7 @@ import { Distancia } from './formularios/distancia/distancia';
 import { Areas } from './formularios/areas/areas';
 import { Usuario } from './formularios/usuario/usuario';
 import { Palindromo } from './formularios/palindromo/palindromo';
+import { Extension } from './formularios/extension/extension';
 
 @NgModule({
   declarations: [
@@ -21,6 +22,7 @@ import { Palindromo } from './formularios/palindromo/palindromo';
     Areas,
     Usuario,
     Palindromo,
+    Extension,
   ],
   imports: [BrowserModule, AppRoutingModule, FormsModule],
   providers: [provideBrowserGlobalErrorListeners()],
